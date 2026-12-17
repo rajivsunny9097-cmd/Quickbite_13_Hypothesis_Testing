@@ -1,6 +1,6 @@
 # QuickBite Delivery Analytics
 
-A compact, beginner-friendly statistics project demonstrating **13 hypothesis tests** using one reproducible synthetic food-delivery dataset (800 orders).
+A statistics project demonstrating **13 hypothesis tests** using one reproducible synthetic food-delivery dataset (800 orders).
 
 > **Data notice:** QuickBite is fictional. The CSV is synthetic and generated with NumPy/Pandas using random seed `42`. It must not be represented as real customer or company data.
 
